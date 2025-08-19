@@ -2,7 +2,7 @@
   "lockfileVersion": 1,
   "workspaces": {
     "": {
-      "name": "my-app",
+      "name": "sample-hono-builder",
       "dependencies": {
         "hono": "^4.9.2",
         "hono-builder": "^0.1.2",
